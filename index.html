@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Autolook | Paneles, Cajones y Volcanes para Car Audio en México</title>
+  <meta name="description" content="Al Autolook fabrica paneles, cajones y volcanes para sistemas de car audio. Venta al mayoreo y menudeo con diseno personalizado y materiales de calidad.">
+  <meta name="keywords" content="Al Autolook, car audio, paneles para car audio, cajones para bajos, volcanes para bocinas, fabricante car audio, mayoreo car audio">
+  <meta property="og:title" content="Al Autolook | Car Audio a la medida">
+  <meta property="og:description" content="Fabricacion especializada de paneles, cajones y volcanes para sistemas de car audio. Mayoreo y menudeo.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       LOADER
+  ══════════════════════════════════════════════════════ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-bulb">
+      <i class="fa-solid fa-volume-high"></i>
+    </div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <span class="loader-text">Cargando...</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════════ -->
+  <header id="navbar" role="banner">
+    <div class="container">
+      <div class="nav-inner">
+
+        <a href="#hero" class="nav-logo" aria-label="Al Autolook — inicio">
+          <img class="nav-logo-img" src="img/logo-autolook.png" alt="Logotipo de Al Autolook Car Audio">
+          <div class="nav-logo-copy">
+            <span>Al Autolook</span>
+            <span>Car Audio</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a href="#why">Soluciones</a></li>
+            <li><a href="#ambientes">Productos</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#producto">Diseño a medida</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <a href="#contacto" class="btn-gold nav-cta" style="font-size:13px; padding:12px 26px;">
+          Cotizar ahora
+        </a>
+
+        <button class="hamburger" id="hamburger"
+                aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mob-menu" aria-label="Menú móvil">
+      <a href="#why">Soluciones</a>
+      <a href="#ambientes">Productos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#producto">Diseño a medida</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#contacto">Cotizar ahora →</a>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <main>
+    <section id="hero" aria-labelledby="hero-heading">
+
+      <!-- Parallax background image (fixed) -->
+      <div class="hero-bg" aria-hidden="true"></div>
+      <!-- Dark overlays -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <!-- Grid texture -->
+      <div class="hero-grid" aria-hidden="true"></div>
+      <!-- Canvas particle orbs -->
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Light shafts -->
+      <div class="hero-rays" aria-hidden="true">
+        <div class="hero-ray r1"></div>
+        <div class="hero-ray r2"></div>
+        <div class="hero-ray r3"></div>
+        <div class="hero-ray r4"></div>
+        <div class="hero-ray r5"></div>
+      </div>
+      <!-- Film grain overlay -->
+      <div class="hero-grain" aria-hidden="true"></div>
+      <!-- One-shot scan reveal -->
+      <div class="hero-scanline" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <!-- Live badge -->
+          <div class="hero-badge" id="hero-badge" aria-hidden="true">
+            <div class="badge-dot"></div>
+            Fabricante car audio · Mayoreo y menudeo · México
+          </div>
+
+          <!-- Animated title -->
+          <h1 class="hero-title" id="hero-heading">
+            <span class="line"><span>Car audio</span></span>
+            <span class="line"><span>hecho a</span></span>
+            <span class="line"><span class="accent">tu medida.</span></span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="hero-sub" id="hero-sub">
+            Fabricamos <strong>paneles, cajones y volcanes</strong> para sistemas de car audio con materiales de calidad, diseno funcional y acabados pensados para sonar y verse mejor.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-ctas" id="hero-ctas">
+            <a href="#contacto" class="btn-gold">
+              Solicitar cotización
+              <i class="fa-solid fa-arrow-right" style="font-size:12px;"></i>
+            </a>
+            <a href="#ambientes" class="btn-outline">
+              <i class="fa-solid fa-volume-high" style="font-size:15px; color:var(--gray);"></i>
+              Ver productos
+            </a>
+          </div>
+
+          <!-- Trust bar -->
+          <div class="hero-trust" id="hero-trust" aria-label="Credenciales">
+            <div class="trust-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              Fabricación especializada
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-bolt"></i>
+              Mayoreo y menudeo
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <i class="fa-solid fa-location-dot"></i>
+              Rincón de Romos, México
+            </div>
+          </div>
+
+        </div><!-- /.hero-content -->
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="scroll-cue" aria-hidden="true">
+        <div class="scroll-mouse">
+          <div class="scroll-mouse-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         MARQUEE
+    ══════════════════════════════════════════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner" id="marquee"></div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════
+         WHY — Features
+    ══════════════════════════════════════════════════ -->
+    <section id="why" aria-labelledby="why-heading">
+      <div class="container">
+
+        <div class="why-header">
+          <div class="reveal">
+            <div class="label">La diferencia Autolook</div>
+            <h2 class="why-quote" id="why-heading">
+              Un buen sistema no solo se escucha fuerte…
+              <em> también se construye con precisión.</em>
+            </h2>
+          </div>
+          <p class="why-sub reveal d2">
+            En Al Autolook fabricamos piezas para car audio con enfoque en resistencia, ajuste y presencia visual. Cada panel, cajon o volcan se prepara para integrarse al vehiculo y responder al nivel de exigencia del proyecto.
+          </p>
+        </div>
+
+        <div class="features-grid">
+
+          <div class="f-card reveal">
+            <div class="f-num" aria-hidden="true">01</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-drafting-compass"></i>
+            </div>
+            <h3>Diseño funcional</h3>
+            <p>Piezas pensadas para alojar bocinas, bajos y componentes con orden, presencia y una instalación más limpia.</p>
+          </div>
+
+          <div class="f-card reveal d1">
+            <div class="f-num" aria-hidden="true">02</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-industry"></i>
+            </div>
+            <h3>Fabricante directo</h3>
+            <p>Producción especializada de paneles, cajones y volcanes para clientes finales y profesionales del sector automotriz.</p>
+          </div>
+
+          <div class="f-card reveal d2">
+            <div class="f-num" aria-hidden="true">03</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-sliders"></i>
+            </div>
+            <h3>Soluciones personalizadas</h3>
+            <p>Desarrollamos configuraciones segun el tipo de vehiculo, el equipo de audio y el resultado visual que busca cada cliente.</p>
+          </div>
+
+          <div class="f-card reveal d3">
+            <div class="f-num" aria-hidden="true">04</div>
+            <div class="f-icon" aria-hidden="true">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Materiales de calidad</h3>
+            <p>Acabados firmes, cortes cuidados e iluminacion integrada en proyectos seleccionados para una experiencia car audio premium.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PRODUCTOS — Paneles, cajones y volcanes
+    ══════════════════════════════════════════════════ -->
+    <section id="ambientes" aria-labelledby="amb-heading">
+      <div class="container">
+
+        <div class="ambientes-top">
+          <div class="reveal">
+            <div class="label">Productos principales</div>
+            <h2 class="section-title" id="amb-heading">
+              Piezas que elevan<br>
+              <span class="gold">tu instalación car audio</span>
+            </h2>
+            <p style="color:var(--gray); margin-top:16px; font-size:15.5px; max-width:440px; line-height:1.7;">
+              Elige la base correcta para montar, proteger y lucir tu sistema con una apariencia profesional.
+            </p>
+          </div>
+          <div class="reveal d2">
+            <span class="ambiente-pill">Mayoreo y menudeo</span>
+          </div>
+        </div>
+
+        <div class="ambientes-grid">
+
+          <!-- Paneles -->
+          <div class="amb-card reveal">
+            <img class="amb-img"
+              src="493926823_1280941004031640_4115130901143038883_n.jpg"
+              alt="Panel personalizado Al Autolook con iluminacion roja para car audio">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(0,184,255,0.15); border-color:rgba(0,184,255,0.42);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-car-side" style="color:#48d9ff;"></i>
+              </div>
+              <h3>Paneles</h3>
+              <p>Diseñados para integrar bocinas y componentes con un acabado limpio, llamativo y listo para exhibirse.</p>
+              <div class="amb-temp">Ajuste visual — Integración precisa</div>
+            </div>
+          </div>
+
+          <!-- Cajones -->
+          <div class="amb-card reveal d1">
+            <img class="amb-img"
+              src="496937018_1293979589394448_8268368136249224065_n.jpg"
+              alt="Cajon para subwoofers Al Autolook con iluminacion azul y verde">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(255,205,65,0.14); border-color:rgba(255,205,65,0.42);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-box-open" style="color:#ffd24d;"></i>
+              </div>
+              <h3>Cajones</h3>
+              <p>Fabricados para alojar bajos y subwoofers con estructura firme, presencia visual y configuracion a medida.</p>
+              <div class="amb-temp">Bajos — Resistencia — Estilo</div>
+            </div>
+          </div>
+
+          <!-- Volcanes -->
+          <div class="amb-card reveal d2">
+            <img class="amb-img"
+              src="725904891_1685142526047896_7872568462430538570_n.jpeg"
+              alt="Volcanes para bocinas Al Autolook con iluminacion azul">
+            <div class="amb-overlay">
+              <div class="amb-icon-wrap"
+                   style="background:rgba(255,79,35,0.15); border-color:rgba(255,112,72,0.42);"
+                   aria-hidden="true">
+                <i class="fa-solid fa-volume-high" style="color:#ff744d;"></i>
+              </div>
+              <h3>Volcanes</h3>
+              <p>Soportes y molduras para resaltar bocinas, mejorar la composicion del montaje y dar identidad al sistema.</p>
+              <div class="amb-temp">Bocinas — Molduras — Personalizacion</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PROCESO — How we work
+    ══════════════════════════════════════════════════ -->
+    <section id="proceso" aria-labelledby="proceso-heading">
+      <div class="container">
+
+        <div class="proceso-header reveal">
+          <div class="label">Cómo trabajamos</div>
+          <h2 class="section-title" id="proceso-heading">
+            De la idea al montaje, <span class="gold">sin vueltas</span>
+          </h2>
+          <p>Aterrizamos lo que necesitas, fabricamos la pieza adecuada y te damos seguimiento para que el proyecto llegue listo para avanzar.</p>
+        </div>
+
+        <div class="proceso-grid">
+
+          <div class="proceso-step reveal">
+            <div class="step-number">Paso 01</div>
+            <h3>Diagnóstico & asesoría</h3>
+            <p>Revisamos el tipo de vehiculo, el equipo de audio y el acabado buscado para recomendar la pieza correcta.</p>
+          </div>
+
+          <div class="proceso-step reveal d1">
+            <div class="step-number">Paso 02</div>
+            <h3>Cotización a medida</h3>
+            <p>Definimos panel, cajon o volcan, cantidades, detalles visuales y condiciones para compra al mayoreo o menudeo.</p>
+          </div>
+
+          <div class="proceso-step reveal d2">
+            <div class="step-number">Paso 03</div>
+            <h3>Fabricación & entrega</h3>
+            <p>Preparamos el producto con atencion al acabado final y mantenemos comunicacion para coordinar la entrega.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         PRODUCTO ESTRELLA
+    ══════════════════════════════════════════════════ -->
+    <section id="producto" aria-labelledby="prod-heading">
+      <div class="container">
+        <div class="producto-wrap">
+
+          <!-- Info -->
+          <div class="reveal">
+            <div class="label">Diseño a medida</div>
+            <h2 class="section-title" id="prod-heading">
+              Cada proyecto merece<br>
+              <span class="gold">una pieza que le quede</span>
+            </h2>
+            <p class="producto-lead">
+              Cuando el sistema de audio crece, la instalacion necesita una base que responda. En Al Autolook fabricamos piezas para presentar, proteger y ordenar el equipo sin perder impacto visual.
+            </p>
+
+            <ul class="feature-rows" aria-label="Características de fabricacion Al Autolook">
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-ruler-combined"></i></div>
+                <div>
+                  <h4>Medidas y configuraciones del proyecto</h4>
+                  <p>Trabajamos segun el equipo, la distribucion del vehiculo y el tipo de pieza que requiere la instalacion.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></div>
+                <div>
+                  <h4>Materiales seleccionados</h4>
+                  <p>Priorizamos estructura, resistencia y acabados para piezas que se sientan firmes y luzcan profesionales.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <div>
+                  <h4>Acabados con identidad</h4>
+                  <p>Colores, formas e iluminacion se integran para que el sistema tenga presencia dentro y fuera del vehiculo.</p>
+                </div>
+              </li>
+              <li class="f-row">
+                <div class="f-row-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></div>
+                <div>
+                  <h4>Para instaladores y entusiastas</h4>
+                  <p>Atendemos compras individuales y solicitudes por volumen para quienes trabajan car audio de forma profesional.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="specs-bar" role="list" aria-label="Especificaciones técnicas">
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">3</span>
+                <span class="spec-name">Líneas clave</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">2</span>
+                <span class="spec-name">Formas de compra</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">MX</span>
+                <span class="spec-name">Atención México</span>
+              </div>
+              <div class="spec-cell" role="listitem">
+                <span class="spec-val">1:1</span>
+                <span class="spec-name">Asesoría directa</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual -->
+          <div class="reveal d2">
+            <div class="panel-scene">
+              <div class="led-panel-body"
+                   role="img" aria-label="Cajon personalizado Al Autolook para sistema de car audio">
+              </div>
+              <div class="p-badge pb-tl" aria-hidden="true">
+                <div class="p-badge-dot"></div>
+                Paneles · Cajones · Volcanes
+              </div>
+              <div class="p-badge pb-br" aria-hidden="true">
+                <i class="fa-solid fa-bolt" style="color:var(--gold);"></i>
+                Mayoreo / Menudeo
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         STATS
+    ══════════════════════════════════════════════════ -->
+    <section id="stats" aria-label="Estadísticas clave">
+      <div class="container">
+        <div class="stats-grid reveal" role="list">
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="3" data-suffix=""
+                 aria-label="3 lineas de producto">0</div>
+            <div class="stat-lbl">Líneas base<br>de producto</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="2" data-suffix=""
+                 aria-label="2 formas de compra">0</div>
+            <div class="stat-lbl">Mayoreo<br>y menudeo</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="1" data-suffix=""
+                 aria-label="1 fabricante especializado">0</div>
+            <div class="stat-lbl">Fabricante<br>especializado</div>
+          </div>
+
+          <div class="stat-cell" role="listitem">
+            <div class="stat-num"
+                 data-count="465" data-suffix=""
+                 aria-label="Lada 465 de contacto">0</div>
+            <div class="stat-lbl">Atención<br>directa</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         SECTORES
+    ══════════════════════════════════════════════════ -->
+    <section id="sectores" aria-labelledby="sec-heading">
+      <div class="container">
+
+        <div class="sectores-hdr reveal">
+          <div class="label">Sectores</div>
+          <h2 class="section-title" id="sec-heading">
+            Hecho para <span class="gold">quienes viven el audio</span>
+          </h2>
+          <p>Soluciones para proyectos personales, instaladores, tiendas y comunidades que buscan una pieza mejor terminada.</p>
+        </div>
+
+        <div class="sectores-grid" role="list">
+          <div class="sector-card reveal" role="listitem">
+            <i class="fa-solid fa-car-rear sector-icon" aria-hidden="true"></i>
+            <h3>Entusiastas</h3>
+          </div>
+          <div class="sector-card reveal d1" role="listitem">
+            <i class="fa-solid fa-screwdriver-wrench sector-icon" aria-hidden="true"></i>
+            <h3>Instaladores</h3>
+          </div>
+          <div class="sector-card reveal d2" role="listitem">
+            <i class="fa-solid fa-store sector-icon" aria-hidden="true"></i>
+            <h3>Tiendas</h3>
+          </div>
+          <div class="sector-card reveal d3" role="listitem">
+            <i class="fa-solid fa-people-group sector-icon" aria-hidden="true"></i>
+            <h3>Comunidades</h3>
+          </div>
+          <div class="sector-card reveal d4" role="listitem">
+            <i class="fa-solid fa-truck-fast sector-icon" aria-hidden="true"></i>
+            <h3>Mayoreo</h3>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CONTACTO
+    ══════════════════════════════════════════════════ -->
+    <section id="contacto" aria-labelledby="contact-heading">
+      <div class="container">
+
+        <div class="contact-hdr reveal">
+          <div class="label">Contacto</div>
+          <h2 class="section-title" id="contact-heading">
+            Cotiza tu <span class="gold">pieza car audio</span>
+          </h2>
+          <p>Comparte qué necesitas y te orientamos por WhatsApp para definir panel, cajon o volcan.</p>
+        </div>
+
+        <div class="contact-box reveal">
+
+          <!-- Info panel -->
+          <div class="contact-info">
+            <h3>Atención directa</h3>
+            <p class="ci-sub">Fabricacion especializada para car audio, con venta al mayoreo y menudeo.</p>
+
+            <ul class="ci-list">
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Ubicación</h4>
+                  <p>Sergio Gimenez Muñoz,<br>
+                     Rincón de Romos Centro,<br>
+                     México.</p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>Teléfono</h4>
+                  <p>
+                    <a href="tel:+524651017050">465 101 7050</a><br>
+                    <a href="mailto:autolook90oficial@gmail.com">autolook90oficial@gmail.com</a>
+                  </p>
+                </div>
+              </li>
+              <li class="ci-item">
+                <div class="ci-icon" aria-hidden="true">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="ci-body">
+                  <h4>WhatsApp</h4>
+                  <p>Escríbenos y cotizamos en minutos.</p>
+                  <a href="https://wa.me/524651017050" target="_blank"
+                     rel="noopener noreferrer" class="ci-wa-link">
+                    Abrir chat →
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div><!-- /.contact-info -->
+
+          <!-- Form -->
+          <div class="contact-form-wrap">
+            <h3>Solicitar Cotización</h3>
+            <form id="wa-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="f-name">Nombre completo</label>
+                  <input type="text" id="f-name" class="form-control"
+                         placeholder="Ej. Nombre Apellido" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="f-interest">¿Qué necesitas?</label>
+                  <select id="f-interest" class="form-control">
+                    <option>Cotización general</option>
+                    <option>Panel para car audio</option>
+                    <option>Cajón para bajo o subwoofer</option>
+                    <option>Volcán para bocinas</option>
+                    <option>Compra al mayoreo</option>
+                    <option>Compra al menudeo</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="f-msg">Detalle del proyecto</label>
+                <textarea id="f-msg" class="form-control" rows="4" required
+                          placeholder="Describe tu vehículo, equipo de audio, cantidad y acabado que buscas..."></textarea>
+              </div>
+              <button type="submit" class="form-submit">
+                <i class="fa-brands fa-whatsapp"></i>
+                Solicitar cotización por WhatsApp
+              </button>
+              <p class="form-note">
+                Al enviar serás redirigido a WhatsApp para continuar la conversación.
+              </p>
+            </form>
+          </div>
+
+        </div><!-- /.contact-box -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img class="footer-logo-img" src="img/logo-autolook.png" alt="Logotipo Al Autolook Car Audio">
+          <span>Al Autolook.</span>
+        </div>
+        <p class="footer-copy">
+          &copy; <span id="year"></span> Al Autolook. Todos los derechos reservados. Rincón de Romos Centro, México.
+        </p>
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/share/197VhBY2Bz/"
+             target="_blank" rel="noopener noreferrer"
+             class="footer-soc" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.tiktok.com/@autolook_90"
+             target="_blank" rel="noopener noreferrer"
+             class="footer-soc" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+          <a href="https://www.youtube.com/@Autolook" target="_blank"
+             rel="noopener noreferrer" class="footer-soc" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://wa.me/524651017050" target="_blank"
+             rel="noopener noreferrer" class="footer-soc" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       FLOATING WHATSAPP
+  ══════════════════════════════════════════════════════ -->
+  <a href="https://wa.me/524651017050?text=Hola%20Al%20Autolook%2C%20visite%20su%20sitio%20web%20y%20me%20gustaria%20cotizar%20una%20pieza%20para%20car%20audio."
+     target="_blank" rel="noopener noreferrer"
+     class="wa-btn" aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
