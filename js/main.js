@@ -212,6 +212,6 @@ function createSpark(width, height, fromLeft = false) {
     length: 12 + Math.random() * 22,
     size: 1 + Math.random() * 1.4,
     life: Math.random() * 0.75,
-    color: ["rgba(255,210,77,", "rgba(22,217,255,", "rgba(255,59,48,"][Math.floor(Math.random() * 3)]
+    color: ["rgba(59,91,253,", "rgba(22,217,255,", "rgba(255,59,48,"][Math.floor(Math.random() * 3)]
   };
 }

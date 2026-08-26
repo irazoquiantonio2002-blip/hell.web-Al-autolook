@@ -3,8 +3,8 @@
   --ink: #0c0d10;
   --panel: #111318;
   --panel-2: #171a20;
-  --gold: #ffd24d;
-  --gold-2: #ff9f1c;
+  --gold: #3b5bfd;
+  --gold-2: #1c34b8;
   --red: #ff3b30;
   --cyan: #16d9ff;
   --white: #f8fafc;
@@ -69,10 +69,10 @@ textarea {
   width: fit-content;
   margin-bottom: 16px;
   padding: 8px 12px;
-  border: 1px solid rgba(255, 210, 77, 0.28);
+  border: 1px solid rgba(59, 91, 253, 0.28);
   border-radius: 999px;
   color: var(--gold);
-  background: rgba(255, 210, 77, 0.08);
+  background: rgba(59, 91, 253, 0.08);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0;
@@ -113,11 +113,11 @@ p {
   height: 72px;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(255, 210, 77, 0.28);
+  border: 1px solid rgba(59, 91, 253, 0.28);
   border-radius: 50%;
   color: var(--gold);
-  background: radial-gradient(circle at 50% 42%, rgba(255, 210, 77, 0.22), rgba(255, 59, 48, 0.06) 52%, rgba(255, 255, 255, 0.02));
-  box-shadow: 0 0 42px rgba(255, 210, 77, 0.22);
+  background: radial-gradient(circle at 50% 42%, rgba(59, 91, 253, 0.22), rgba(255, 59, 48, 0.06) 52%, rgba(255, 255, 255, 0.02));
+  box-shadow: 0 0 42px rgba(59, 91, 253, 0.22);
   font-size: 28px;
 }
 
@@ -247,9 +247,9 @@ p {
 
 .btn-gold,
 .form-submit {
-  color: #111;
-  background: linear-gradient(135deg, var(--gold), var(--gold-2) 58%, #ff6b2b);
-  box-shadow: 0 16px 34px rgba(255, 159, 28, 0.26);
+  color: #fff;
+  background: linear-gradient(135deg, var(--gold), var(--gold-2) 58%, #0d1a66);
+  box-shadow: 0 16px 34px rgba(28, 52, 184, 0.26);
 }
 
 .btn-outline {
@@ -387,7 +387,7 @@ p {
 }
 
 .r1 { left: 55%; animation-delay: 0.1s; }
-.r2 { left: 64%; animation-delay: 0.8s; background: linear-gradient(180deg, transparent, rgba(255, 210, 77, 0.24), transparent); }
+.r2 { left: 64%; animation-delay: 0.8s; background: linear-gradient(180deg, transparent, rgba(59, 91, 253, 0.24), transparent); }
 .r3 { left: 74%; animation-delay: 1.2s; }
 .r4 { left: 84%; animation-delay: 1.7s; background: linear-gradient(180deg, transparent, rgba(255, 59, 48, 0.24), transparent); }
 .r5 { left: 93%; animation-delay: 2.2s; }
@@ -405,7 +405,7 @@ p {
 .hero-scanline {
   height: 2px;
   top: 0;
-  background: linear-gradient(90deg, transparent, rgba(22, 217, 255, 0.8), rgba(255, 210, 77, 0.58), transparent);
+  background: linear-gradient(90deg, transparent, rgba(22, 217, 255, 0.8), rgba(59, 91, 253, 0.58), transparent);
   animation: scan 5s ease-in-out infinite;
 }
 
@@ -665,10 +665,10 @@ section {
   height: 46px;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(255, 210, 77, 0.3);
+  border: 1px solid rgba(59, 91, 253, 0.3);
   border-radius: 8px;
   color: var(--gold);
-  background: rgba(255, 210, 77, 0.08);
+  background: rgba(59, 91, 253, 0.08);
 }
 
 .f-card .f-icon {
@@ -913,7 +913,7 @@ section {
   border-radius: var(--radius);
   overflow: hidden;
   background:
-    linear-gradient(180deg, rgba(255, 210, 77, 0.08), rgba(22, 217, 255, 0.08)),
+    linear-gradient(180deg, rgba(59, 91, 253, 0.08), rgba(22, 217, 255, 0.08)),
     #0b0c10;
   box-shadow: var(--shadow);
 }
@@ -1124,8 +1124,8 @@ section {
 }
 
 .form-control:focus {
-  border-color: rgba(255, 210, 77, 0.6);
-  box-shadow: 0 0 0 4px rgba(255, 210, 77, 0.09);
+  border-color: rgba(59, 91, 253, 0.6);
+  box-shadow: 0 0 0 4px rgba(59, 91, 253, 0.09);
 }
 
 select.form-control option {
@@ -1205,7 +1205,7 @@ footer {
 }
 
 .footer-soc:hover {
-  color: #111;
+  color: #fff;
   background: var(--gold);
   transform: translateY(-2px);
 }
